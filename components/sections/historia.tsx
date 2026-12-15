@@ -6,6 +6,7 @@ import { Eyebrow } from '@/components/ui/eyebrow'
 import { Revelar } from '@/components/ui/reveal'
 import { frase, hitos, joe } from '@/lib/joe-poker'
 import { useReduceMotion } from '@/lib/motion'
+import { numSeccion } from '@/lib/time-bank'
 
 /** Color de cada hito: del violeta de la marca al rojo del presente. */
 const COLORES = ['#8b5cf6', '#a78bfa', '#f08a99', '#d6334b']
@@ -104,7 +105,7 @@ export function Historia() {
       className="mx-auto grid w-full max-w-[1100px] scroll-mt-[70px] gap-16 px-[clamp(20px,4vw,56px)] py-[clamp(72px,10vw,130px)]"
     >
       <Revelar className="grid gap-3">
-        <Eyebrow>07 · Cómo empecé</Eyebrow>
+        <Eyebrow>{numSeccion(7)} · Cómo empecé</Eyebrow>
         <h2 className="font-display text-[clamp(64px,8vw,120px)] font-normal uppercase leading-[0.85]">
           De la mesa de
           <br />

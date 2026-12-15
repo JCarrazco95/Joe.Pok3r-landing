@@ -866,7 +866,9 @@ export const frase = {
  * Un campo vacío ('') sale como "—": significa que todavía no hay dato, nunca un
  * cero ni un puesto inventado. Se llena con lo que mande Joe.
  */
-export const modoPanama = true
+// Apagado el 4 dic 2026: lo reemplaza el modo Las Vegas (lib/vegas.ts). Los
+// resultados de Panamá siguen en Resultados y en Circuito.
+export const modoPanama = false
 
 export type PanamaEstadoId = 'previa' | 'jugando' | 'itm' | 'eliminado' | 'campeon'
 

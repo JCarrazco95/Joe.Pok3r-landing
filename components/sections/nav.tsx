@@ -5,14 +5,18 @@ import { useEffect, useRef, useState } from 'react'
 
 import { Boton } from '@/components/ui/button'
 import { joe, modoPanama } from '@/lib/joe-poker'
+import { hayTimeBank } from '@/lib/time-bank'
+import { modoVegas } from '@/lib/vegas'
 import { cn } from '@/lib/utils'
 
 type Ancla = { id: string; etiqueta: string; vivo?: boolean }
 
 const ANCLAS: Ancla[] = [
   // Modo Panamá: el primer enlace, con el punto rojo parpadeante.
+  ...(modoVegas ? [{ id: 'vegas', etiqueta: 'Las Vegas', vivo: true }] : []),
   ...(modoPanama ? [{ id: 'panama', etiqueta: 'Panamá', vivo: true }] : []),
   { id: 'redes', etiqueta: 'Redes' },
+  ...(hayTimeBank ? [{ id: 'time-bank', etiqueta: 'Time Bank' }] : []),
   { id: 'reels', etiqueta: 'Reels' },
   { id: 'galeria', etiqueta: 'Galería' },
   { id: 'resultados', etiqueta: 'Resultados' },
