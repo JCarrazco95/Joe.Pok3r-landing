@@ -2,6 +2,7 @@ import { Revelar } from '@/components/ui/reveal'
 import { Seccion, TituloSeccion } from '@/components/ui/section'
 import { circuito, type ParadaConDatos } from '@/lib/circuito'
 import { fechaCorta, resultadoVisible } from '@/lib/formato'
+import { numSeccion } from '@/lib/time-bank'
 import { cn } from '@/lib/utils'
 
 function Parada({ p }: { p: ParadaConDatos }) {
@@ -72,7 +73,7 @@ export function Circuito() {
   return (
     <Seccion id="circuito" className="grid gap-12 pt-[clamp(96px,11vw,140px)]">
       <Revelar className="flex flex-wrap items-end justify-between gap-6">
-        <TituloSeccion eyebrow="05 · Circuito" className="mb-0">
+        <TituloSeccion eyebrow={`${numSeccion(5)} · Circuito`} className="mb-0">
           Parada
           <br />
           por parada

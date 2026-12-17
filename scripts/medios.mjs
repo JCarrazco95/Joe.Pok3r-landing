@@ -108,7 +108,10 @@ const titulo = (torneo, nombre) => {
 
 const nuevos = []
 if (!FFPROBE) console.warn('Aviso: no encuentro ffprobe; si hay reels nuevos, el script se detendrá.')
-for (const torneo of readdirSync(CARPETA, { withFileTypes: true }).filter((d) => d.isDirectory())) {
+// Carpetas que se suben a R2 pero no son reels: tienen su propia lista
+// (time-bank → lib/time-bank.ts, a mano, con el título que le pone Joe).
+const NO_SON_REELS = new Set(['time-bank'])
+for (const torneo of readdirSync(CARPETA, { withFileTypes: true }).filter((d) => d.isDirectory() && !NO_SON_REELS.has(d.name))) {
   for (const f of readdirSync(join(CARPETA, torneo.name)).filter((n) => n.endsWith('.mp4')).sort()) {
     const ruta = `${torneo.name}/${f}`
     if (!yaListados.has(ruta)) nuevos.push({ torneo: torneo.name, nombre: basename(f, '.mp4'), ruta })

@@ -13,6 +13,9 @@ import { Pie } from '@/components/sections/pie'
 import { Redes } from '@/components/sections/redes'
 import { ReelsSeccion } from '@/components/sections/reels'
 import { Resultados } from '@/components/sections/resultados'
+import { TimeBank } from '@/components/sections/time-bank'
+import { Vegas } from '@/components/sections/vegas'
+import { modoVegas } from '@/lib/vegas'
 import { TuMano } from '@/components/sections/tu-mano'
 import { estadoManual } from '@/lib/directo'
 import { KICK_CHANNEL_SLUG, SITE_URL } from '@/lib/env'
@@ -53,14 +56,15 @@ export default function JoePokerPage() {
               interruptor manual; el navegador lo corrige con Kick (/api/en-vivo). */}
           <EnVivo />
   
-          {/* Orden: Hero → Panamá → Redes → Reels → Galería → Resultados →
+          {/* Orden: Hero → Las Vegas (antes Panamá) → Redes → Time Bank (sólo con videos) → Reels → Galería → Resultados →
               Circuito → Tu mano → Historia → En números → Contacto. (Reels subió de la
               v1.3, que lo tenía antes de Contacto.) La marquesina roja cuelga
               del hero. */}
           <Hero />
           <Marquesina />
-          {modoPanama ? <Panama /> : null}
+          {modoVegas ? <Vegas /> : modoPanama ? <Panama /> : null}
           <Redes />
+          <TimeBank />
           <ReelsSeccion />
           <Galeria />
           <Resultados />

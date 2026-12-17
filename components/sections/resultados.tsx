@@ -18,6 +18,7 @@ import { fechaCorta, ordinal, partirPremio, resultadoVisible } from '@/lib/forma
 import { ProximoPanama } from '@/components/panama/proximo-panama'
 import { galeria, joe, modoPanama, resultados, type Resultado } from '@/lib/joe-poker'
 import { usePunteroFino, useReduceMotion } from '@/lib/motion'
+import { numSeccion } from '@/lib/time-bank'
 import { cn } from '@/lib/utils'
 
 import { Tablero } from './tablero'
@@ -255,7 +256,7 @@ export function Resultados() {
   return (
     <Seccion id="resultados" className="grid gap-12 pt-[clamp(96px,11vw,140px)]">
       <Revelar className="flex flex-wrap items-end justify-between gap-6">
-        <TituloSeccion eyebrow="04 · Resultados" className="mb-0">
+        <TituloSeccion eyebrow={`${numSeccion(4)} · Resultados`} className="mb-0">
           En la mesa
           <br />
           final

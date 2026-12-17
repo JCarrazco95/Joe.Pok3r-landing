@@ -7,6 +7,7 @@ import { Eyebrow } from '@/components/ui/eyebrow'
 import { Revelar } from '@/components/ui/reveal'
 import { COLOR_ACCION, esRoja, repartir, veredicto, type Carta } from '@/lib/mano'
 import { useReduceMotion } from '@/lib/motion'
+import { numSeccion } from '@/lib/time-bank'
 
 const INICIAL: [Carta, Carta] = [
   { r: 'J', s: '♠' },
@@ -152,7 +153,7 @@ export function TuMano() {
         className="relative mx-auto grid max-w-[1100px] grid-cols-[repeat(auto-fit,minmax(min(100%,420px),1fr))] items-center gap-14"
       >
         <Revelar className="grid gap-5">
-          <Eyebrow>06 · Tu turno</Eyebrow>
+          <Eyebrow>{numSeccion(6)} · Tu turno</Eyebrow>
           <h2 className="font-display text-[clamp(64px,8vw,120px)] font-normal uppercase leading-[0.85]">
             ¿Qué haría
             <br />

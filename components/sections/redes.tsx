@@ -4,6 +4,7 @@ import { Seccion } from '@/components/ui/section'
 import { enlaces, type Enlace } from '@/lib/joe-poker'
 import { cn } from '@/lib/utils'
 
+import { Publicaciones } from './publicaciones'
 import { RedesFichas } from './redes-fichas'
 
 /**
@@ -105,6 +106,8 @@ export function Redes() {
           </li>
         ))}
       </ul>
+
+      <Publicaciones />
     </Seccion>
   )
 }
