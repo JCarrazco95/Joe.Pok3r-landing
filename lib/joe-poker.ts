@@ -72,6 +72,37 @@ export type Reel = {
  * demás que dice la página.
  */
 export const resultados: Resultado[] = [
+  // WPT World Championship (Wynn Las Vegas, dic 2026). Puesto y premio salen de
+  // las piezas de Joe; el PLO además del comprobante de Wynn (7 dic). Las fechas
+  // del Prime y del Main son aproximadas: confirmar con Joe.
+  {
+    fecha: '2026-12-17',
+    torneo: 'Main Event · Event #27',
+    serie: 'WPT World Championship',
+    sede: 'Wynn Las Vegas',
+    buyIn: '$10,400 USD',
+    puesto: null,
+    nota: 'Cerró el día 1 con 264,000 fichas',
+  },
+  {
+    fecha: '2026-12-16',
+    torneo: 'Prime Championship $5M GTD · Event #11',
+    serie: 'WPT World Championship',
+    sede: 'Wynn Las Vegas',
+    buyIn: '$1,100 USD',
+    puesto: 358,
+    field: 8846,
+    premio: '$3,260 USD',
+  },
+  {
+    fecha: '2026-12-07',
+    torneo: 'PLO Mystery Bounty $500K GTD · Event #13',
+    serie: 'WPT World Championship',
+    sede: 'Wynn Las Vegas',
+    puesto: 45,
+    field: 541,
+    premio: '$2,561 USD',
+  },
   // Panamá y el online salen de la app de la WSOP (perfil de Joe Vega, captura
   // del 16 nov 2026). Los premios van en USD, como los muestra la app.
   {
