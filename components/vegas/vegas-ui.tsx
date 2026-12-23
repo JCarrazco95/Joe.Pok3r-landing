@@ -1,3 +1,4 @@
+import { resultados } from '@/lib/joe-poker'
 import { VEGAS, VEGAS_ESTADOS, vegasEstado } from '@/lib/vegas'
 import { cn } from '@/lib/utils'
 
@@ -67,6 +68,9 @@ export function PildoraVegas() {
 
 /** Línea "En Las Vegas" bajo el nombre, con la serie y el estado. */
 export function LineaVegas() {
+  // Torneo cerrado y con cobros: se cuenta lo que pasó, no el estado.
+  const cobros = resultados.filter((r) => r.serie === VEGAS.serieResultados && r.premio).length
+  const cerrado = (vegasEstado === 'eliminado' || vegasEstado === 'campeon') && cobros > 0
   return (
     <div className="hero-sube pointer-events-auto -mt-1.5 flex flex-wrap items-center gap-[clamp(18px,3vw,40px)] [--i:1]">
       <div className="flex items-center gap-4">
@@ -86,7 +90,7 @@ export function LineaVegas() {
           style={{ color: ESTADO_VEGAS.color }}
           className="font-display text-[clamp(40px,4vw,56px)] leading-[0.9]"
         >
-          {ESTADO_VEGAS.label}
+          {cerrado ? `${cobros} ${cobros === 1 ? 'cobro' : 'cobros'}` : ESTADO_VEGAS.label}
         </span>
       </div>
     </div>

@@ -2,22 +2,41 @@ import { Eyebrow } from '@/components/ui/eyebrow'
 import { Revelar } from '@/components/ui/reveal'
 import { GrillaVideos } from '@/components/ui/videos'
 import { EstadoVegas, ORO, SelloVegas } from '@/components/vegas/vegas-ui'
-import { fechaCorta, resultadoVisible } from '@/lib/formato'
+import { fechaCorta, ordinal, resultadoVisible } from '@/lib/formato'
 import { resultados } from '@/lib/joe-poker'
-import { dato } from '@/lib/panama'
+import { dato, totalUSD } from '@/lib/panama'
 import { cn } from '@/lib/utils'
-import { VEGAS, videosVegas } from '@/lib/vegas'
+import { VEGAS, vegasEstado, videosVegas } from '@/lib/vegas'
 
 /** Lo que Joe jugó en Las Vegas, del más reciente al más viejo (así ya viene `resultados`). */
 const delTorneo = resultados.filter((r) => r.serie === VEGAS.serieResultados)
 
+/** Con el torneo cerrado y resultados registrados, las cifras cuentan lo que pasó. */
+const terminado = (vegasEstado === 'eliminado' || vegasEstado === 'campeon') && delTorneo.length > 0
+const cobrados = delTorneo.flatMap((r) => (r.premio ? [r.premio] : []))
+const mejor = delTorneo
+  .filter((r) => r.puesto !== null)
+  .sort((a, b) => (a.puesto as number) - (b.puesto as number))[0]
+const total = totalUSD(cobrados)
+
 /** Las cifras de la sección. Sin dato salen en gris, con "—". */
-const CELDAS = [
+const CELDAS = terminado
+  ? [
+      { k: 'TORNEOS', v: String(delTorneo.length), sub: VEGAS.serie },
+      { k: 'COBROS', v: String(cobrados.length), sub: `de ${delTorneo.length} torneos` },
+      {
+        k: 'MEJOR PUESTO',
+        v: mejor ? ordinal(mejor.puesto as number) : '',
+        sub: mejor ? `${mejor.torneo}${mejor.field ? ` · de ${mejor.field}` : ''}` : '',
+      },
+      { k: 'PREMIOS', v: total === null ? '' : `$${total.toLocaleString('en-US')}`, sub: 'USD · suma de los cobros' },
+    ]
+  : [
   { k: 'EVENTO', v: VEGAS.evento, sub: VEGAS.serie },
   { k: 'DÍA', v: VEGAS.dia, sub: VEGAS.sede },
   { k: 'STACK', v: VEGAS.stack, sub: 'Se actualiza en los breaks' },
   { k: 'PUESTO', v: VEGAS.puesto, sub: 'Al cierre del día' },
-]
+    ]
 
 /**
  * Sección #vegas (modo Las Vegas): título con el sello, estado de Joe, cuatro
@@ -34,7 +53,7 @@ export function Vegas() {
         <Revelar className="grid gap-[22px]">
           <div className="flex flex-wrap items-center gap-3.5">
             <Eyebrow className="tracking-[0.3em] text-[#f5c451]">
-              En vivo · {VEGAS.ciudad}
+              {terminado ? `${VEGAS.ciudad} · Así le fue` : `En vivo · ${VEGAS.ciudad}`}
             </Eyebrow>
             <EstadoVegas className="px-3 py-1.5" />
           </div>

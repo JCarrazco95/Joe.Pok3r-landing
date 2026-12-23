@@ -11,6 +11,8 @@ describe('circuito', () => {
 
   it('separa Panamá, Austin, CDMX y Houston por fechas', () => {
     const por = (id: string) => circuito.find((p) => p.id === id)!
+    expect(por('wpt-vegas').torneos).toHaveLength(3)
+    expect(por('wpt-vegas').cobros).toBe(2)
     expect(por('panama').torneos).toHaveLength(2)
     expect(por('panama').cobros).toBe(2)
     expect(por('online').torneos).toHaveLength(1)

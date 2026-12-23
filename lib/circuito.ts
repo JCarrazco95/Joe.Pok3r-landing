@@ -25,6 +25,16 @@ export type Parada = {
 /** De la más reciente a la más vieja. */
 export const paradas: Parada[] = [
   {
+    id: 'wpt-vegas',
+    nombre: 'WPT World Championship',
+    lugar: 'Wynn Las Vegas',
+    desde: '2026-11-27',
+    hasta: '2026-12-21',
+    fechas: '27 nov–21 dic 2026',
+    carpeta: 'vegas',
+    pendiente: 'Falta el puesto final del Main Event.',
+  },
+  {
     id: 'panama',
     nombre: 'WSOP Circuit Panamá',
     lugar: 'Ciudad de Panamá',

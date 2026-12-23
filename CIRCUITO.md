@@ -17,6 +17,7 @@ archivo es la copia legible; si un dato cambia en `joe-poker.ts`, se corrige aqu
 
 | # | Parada | Fechas | Torneos jugados | Cobros | Medios (reels / fotos) |
 | --- | --- | --- | --- | --- | --- |
+| 0 | WPT World Championship · Las Vegas | 27 nov–21 dic 2026 | 3 | 2 (45.º, 358.º) + Main sin puesto | — |
 | 1 | WSOP Circuit Panamá | 5–15 nov 2026 | 2 | 2 (5.º, 32.º) | 16 / 0 |
 | 2 | Texas Card House · Houston | 24 oct 2026 | 1 | — | 11 / 4 |
 | 3 | WSOP Circuit Austin | 14–17 sep 2026 | 2 | 2 (92.º, 43.º) | 10 / 0 |
@@ -26,6 +27,20 @@ archivo es la copia legible; si un dato cambia en `joe-poker.ts`, se corrige aqu
 
 Conteos de medios: reels y fotos de `lib/medios.ts` (`reelsR2`, `galeriaR2`). Los reels y fotos
 locales de `public/` no se cuentan aquí.
+
+---
+
+## 0 · WPT World Championship · Wynn Las Vegas · 27 nov–21 dic 2026
+
+Fuente: piezas de video de Joe; el PLO además con comprobante de Wynn.
+
+| Fecha | Torneo | Buy-in | Puesto | Premio |
+| --- | --- | --- | --- | --- |
+| 17 dic * | Main Event · Event #27 (día 1: 264,000 fichas) | $10,400 USD | — | — |
+| 16 dic * | Prime Championship $5M GTD · Event #11 | $1,100 USD | 358 de 8,846 | $3,260 USD |
+| 7 dic | PLO Mystery Bounty $500K GTD · Event #13 | — | 45 de 541 | $2,561 USD |
+
+\* Fecha aproximada, por confirmar. Falta también cómo terminó el Main Event.
 
 ---
 
