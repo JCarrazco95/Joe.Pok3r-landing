@@ -14,6 +14,7 @@ export const MEDIA_URL = (process.env.NEXT_PUBLIC_MEDIA_URL ?? 'https://pub-254d
 const medio = (ruta: string) => `${MEDIA_URL}/web/${ruta}`
 
 export const reelsR2: Reel[] = [
+  { src: medio("gg-online/victoria-gg.mp4"), poster: medio("gg-online/victoria-gg.jpg"), titulo: "GGPoker · Campeón", seg: 12, vertical: true },
   { src: medio("panama/all-in-77-reel-ig.mp4"), poster: medio("panama/all-in-77-reel-ig.jpg"), titulo: "Panamá · All in con 77", seg: 167, vertical: true },
   { src: medio("panama/bubble-reel.mp4"), poster: medio("panama/bubble-reel.jpg"), titulo: "Panamá · La burbuja", seg: 22, vertical: true },
   { src: medio("panama/casinopanama-story-ig-30fps.mp4"), poster: medio("panama/casinopanama-story-ig-30fps.jpg"), titulo: "Panamá · El casino", seg: 57, vertical: true },

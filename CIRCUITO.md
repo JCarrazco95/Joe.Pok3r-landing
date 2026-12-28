@@ -17,6 +17,7 @@ archivo es la copia legible; si un dato cambia en `joe-poker.ts`, se corrige aqu
 
 | # | Parada | Fechas | Torneos jugados | Cobros | Medios (reels / fotos) |
 | --- | --- | --- | --- | --- | --- |
+| — | GGPoker (en línea) | 25 dic 2026 | 1 | 1 (1.º) | 1 / 0 |
 | 0 | WPT World Championship · Las Vegas | 27 nov–21 dic 2026 | 3 | 2 (45.º, 358.º) + Main sin puesto | — |
 | 1 | WSOP Circuit Panamá | 5–15 nov 2026 | 2 | 2 (5.º, 32.º) | 16 / 0 |
 | 2 | Texas Card House · Houston | 24 oct 2026 | 1 | — | 11 / 4 |
@@ -27,6 +28,16 @@ archivo es la copia legible; si un dato cambia en `joe-poker.ts`, se corrige aqu
 
 Conteos de medios: reels y fotos de `lib/medios.ts` (`reelsR2`, `galeriaR2`). Los reels y fotos
 locales de `public/` no se cuentan aquí.
+
+---
+
+## GGPoker · En línea · 25 dic 2026
+
+Fuente: pieza de video de Joe.
+
+| Fecha | Torneo | Buy-in | Puesto | Premio |
+| --- | --- | --- | --- | --- |
+| 25 dic | Bounty Hunters Turbo Special | $215 USD | 1 de 46 | $2,822.61 USD ($1,297.61 + $1,525 bounties) |
 
 ---
 

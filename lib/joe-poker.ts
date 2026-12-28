@@ -72,6 +72,18 @@ export type Reel = {
  * demás que dice la página.
  */
 export const resultados: Resultado[] = [
+  // Online, de la pieza de Joe (Victoria-GG, 25 dic 2026).
+  {
+    fecha: '2026-12-25',
+    torneo: 'Bounty Hunters Turbo Special $215',
+    serie: 'GGPoker',
+    sede: 'En línea',
+    buyIn: '$215 USD',
+    puesto: 1,
+    field: 46,
+    premio: '$2,822.61 USD',
+    nota: 'Campeón: $1,297.61 de premio y $1,525 en bounties',
+  },
   // WPT World Championship (Wynn Las Vegas, dic 2026). Puesto y premio salen de
   // las piezas de Joe; el PLO además del comprobante de Wynn (7 dic). Las fechas
   // del Prime y del Main son aproximadas: confirmar con Joe.
@@ -782,6 +794,7 @@ export const galeria: Foto[] = [...galeriaLocal, ...galeriaR2]
  * se sabe (el Day, el field), nunca un puesto.
  */
 export const tablero: readonly (readonly [string, string])[] = [
+  ['BOUNTY HUNTERS', '1.º · GGPOKER'],
   ['HIGH ROLLER 2.5M', '6.º · $160K MXN'],
   ['MINI MAIN EVENT', '5.º DAY1A · 296K'],
   ['THE OPENER', 'DAY 1C · CIRCUIT'],

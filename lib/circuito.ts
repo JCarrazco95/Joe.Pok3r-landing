@@ -25,6 +25,15 @@ export type Parada = {
 /** De la más reciente a la más vieja. */
 export const paradas: Parada[] = [
   {
+    id: 'ggpoker',
+    nombre: 'GGPoker',
+    lugar: 'En línea',
+    desde: '2026-12-22',
+    hasta: '2026-12-31',
+    fechas: '25 dic 2026',
+    carpeta: 'gg-online',
+  },
+  {
     id: 'wpt-vegas',
     nombre: 'WPT World Championship',
     lugar: 'Wynn Las Vegas',
