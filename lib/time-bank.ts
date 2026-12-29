@@ -20,7 +20,27 @@ export const timeBank = (archivo: string) => `${MEDIA_URL}/web/time-bank/${archi
 
 export const videosTimeBank: VideoTimeBank[] = [
   {
-    // Título provisional, tomado de los subtítulos del video: confirmar con Joe.
+    titulo: 'Suerte o habilidad',
+    src: timeBank('suerte-o-habilidad.mp4'),
+    poster: timeBank('suerte-o-habilidad.jpg'),
+    seg: 157,
+    vertical: true,
+  },
+  {
+    titulo: 'Panamá · Parte 1',
+    src: timeBank('panama-1.mp4'),
+    poster: timeBank('panama-1.jpg'),
+    seg: 147,
+    vertical: true,
+  },
+  {
+    titulo: 'Panamá · Parte 2',
+    src: timeBank('panama-2.mp4'),
+    poster: timeBank('panama-2.jpg'),
+    seg: 133,
+    vertical: true,
+  },
+  {
     titulo: 'El póker, como la vida',
     src: timeBank('poker-vida.mp4'),
     poster: timeBank('poker-vida.jpg'),
